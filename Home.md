@@ -5,3 +5,7 @@
 
 ### これは h3 タグです。
 [こちらのリンクから遊べます。](https://yukki143.github.io/assessment/assessment.html)
+
+## 診断結果
+
+[診断結果の詳細はこちら](Results)
